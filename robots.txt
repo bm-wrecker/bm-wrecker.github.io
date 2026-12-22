@@ -20,3 +20,5 @@ User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://bm-wrecker.github.io/sitemap.xml
+
+#DaumWebMasterTool:052fd93478967760ca16bcdf75f11232854417a273f715abb4a28b79fdddb0eb:ANvGM16H7lreemQleAEgWQ==
